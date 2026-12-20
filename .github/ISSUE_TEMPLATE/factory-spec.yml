@@ -1,0 +1,63 @@
+name: Factory spec
+description: Spec for the dark code factory (implemented and verified without steering).
+title: "[factory] "
+labels:
+  - factory
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Hand the dark code factory a complete spec. It is implemented and verified
+        without steering: no questions, no follow-ups, no access to you or to the
+        work in progress. Everything the factory needs to decide correctly must be
+        written here; if a gap would only be resolved by asking you, close it in
+        this spec instead.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should exist, and what should be true about it, when this work is done?
+    validations:
+      required: true
+  - type: textarea
+    id: non-goals
+    attributes:
+      label: Non-Goals
+      description: What is explicitly out of scope, so the factory does not widen the work?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: >-
+        One checkable statement per line: inputs, outputs, error shapes,
+        request paths/params.
+      placeholder: |
+        Writing a record with bad input X fails with error shape Y.
+        GET /facilities returns exactly the fields A, B, C.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints
+      description: >-
+        Limits the implementation must respect: stable public API, no new deps,
+        no network in tests. List only what applies.
+      placeholder: |
+        The public API of ExRecreation.Client stays as documented.
+        Tests must not hit the network.
+    validations:
+      required: false
+  - type: textarea
+    id: holdout-hint
+    attributes:
+      label: Holdout Hint
+      description: >-
+        Edge cases a hidden holdout should cover. Name scenarios and inputs;
+        never paste holdout code.
+      placeholder: |
+        Empty result sets, rate-limited responses, one malformed field.
+    validations:
+      required: false
