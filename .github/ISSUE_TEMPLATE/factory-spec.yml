@@ -45,6 +45,7 @@ body:
       description: >-
         Limits the implementation must respect: stable public API, no new deps,
         no network in tests. List only what applies.
+        New/changed modules must keep overall coverage at or above the project's threshold (coveralls.json / mix.exs test_coverage). Add tests for every new module. Report coverage before and after in the PR body.
       placeholder: |
         The public API of ExRecreation.Client stays as documented.
         Tests must not hit the network.
